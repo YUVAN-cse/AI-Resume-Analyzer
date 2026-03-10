@@ -1,0 +1,18 @@
+.button{
+    color: whitesmoke;
+    border: none;
+    padding: 1rem 1.2rem;
+    border-radius: 1.2rem;
+    cursor: pointer;
+
+
+    transition: all 0.2s ease-in-out;
+    &.primary-button{
+        background-color: #fb2961;
+        color : whitesmoke;
+    }
+
+    &:active{
+        transform: scale(0.98);
+    }
+}
