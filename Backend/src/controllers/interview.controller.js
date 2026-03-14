@@ -71,7 +71,6 @@ async function getAllInterviewReportsController(req, res) {
   .sort({ createdAt: -1 })
   .select("-resume -selfDescription -jobDescription -__v -technicalQuestions -behavioralQuestions -skillGaps -preparationPlans");
    console.log("Fetching all interview reports for user:", req.user.id);
-    console.log("results : blah blah in interview.controller.js" , reports);
     res.status(200).json({ message: "Reports found", reports });
   } catch (error) {
     res.status(500).json({ message: "Error getting reports 11", error });
