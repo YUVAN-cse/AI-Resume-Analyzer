@@ -2,7 +2,6 @@ import React, { useState  , useEffect} from 'react'
 import "../style/interview.scss"
 import { useInterview } from '../hooks/useInterview.js'
 import { useParams } from 'react-router-dom'
-import { useNavigate } from 'react-router-dom'
 
 const NAV_ITEMS = [
   { key: 'technical', label: 'Technical Questions' },
